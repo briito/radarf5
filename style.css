@@ -26,7 +26,7 @@ body {
   padding: 2rem 1rem;
 }
 
-.bio-wrapper {
+.site-wrapper {
   width: 100%;
   max-width: 460px;
   background: var(--purple-gradient);
@@ -68,7 +68,7 @@ body {
   display: block;
 }
 
-.bio {
+.brand-tagline {
   color: #e2e8f0;
   font-size: 0.95rem;
   opacity: 0.9;
@@ -240,7 +240,7 @@ body.legal-body {
   color: var(--legal-text-primary);
 }
 
-/* Voltar ao bio site: cor suave e sem sublinhado. */
+/* Voltar à página principal: cor suave e sem sublinhado. */
 .legal-page .legal-back {
   width: 100%;
   margin-top: 34px;
@@ -306,3 +306,5 @@ body.legal-body {
     margin-top: 26px;
   }
 }
+
+.company-details { margin-top: 0.65rem; line-height: 1.5; overflow-wrap: anywhere; }
