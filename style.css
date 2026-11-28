@@ -308,3 +308,7 @@ body.legal-body {
 }
 
 .company-details { margin-top: 0.65rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* Transparência de afiliados no rodapé da página principal. */
+.site-wrapper:not(.legal-page) footer .affiliate-notice { max-width: 34rem; margin: 0 auto 0.9rem; font-size: 0.78rem; line-height: 1.5; opacity: 0.9; }
+.site-wrapper:not(.legal-page) footer .affiliate-notice a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
