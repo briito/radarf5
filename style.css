@@ -312,3 +312,14 @@ body.legal-body {
 /* Transparência de afiliados no rodapé da página principal. */
 .site-wrapper:not(.legal-page) footer .affiliate-notice { max-width: 34rem; margin: 0 auto 0.9rem; font-size: 0.78rem; line-height: 1.5; opacity: 0.9; }
 .site-wrapper:not(.legal-page) footer .affiliate-notice a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+.cookie-settings { background:none; border:0; color:inherit; font:inherit; cursor:pointer; text-decoration:underline; }
+.cookie-panel { position:fixed; z-index:1000; bottom:12px; right:12px; left:auto; width:min(360px, calc(100% - 24px)); box-sizing:border-box; margin:0; padding:14px; border:1px solid #555; border-radius:10px; background:#1c1c24; color:#fff; box-shadow:0 4px 18px #0005; text-align:left; font:13px/1.45 system-ui,sans-serif; max-height:80vh; overflow:auto; }
+.cookie-panel [hidden], .cookie-panel[hidden] { display:none !important; }
+.cookie-panel h2 { font-size:15px; margin:0 0 5px; }
+.cookie-panel p { margin:0 0 8px; }
+.cookie-panel a { color:#ccff00; text-decoration:underline; }
+.cookie-panel label { display:block; margin:8px 0; }
+.cookie-actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.cookie-actions button { flex:1 1 auto; background:#262632; color:#fff; border:1px solid #aaa; border-radius:6px; padding:8px 6px; min-height:36px; cursor:pointer; font:inherit; }
+.cookie-actions button:focus-visible, .cookie-settings:focus-visible { outline:2px solid #ccff00; outline-offset:2px; }
